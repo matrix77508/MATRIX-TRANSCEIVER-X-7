@@ -2,7 +2,7 @@
   <img src="NEO_SIGNAL_X7_CORE.png" width="450" alt="Neo Signal Translator Unit X-7">
 </p>
 
-<h1 align="center">📟 MATRIX TRANSCEIVER X-7</h1>
+<h1 align="center"> MATRIX TRANSCEIVER X-7</h1>
 
 <p align="center">
   <strong>The Ultimate Audio-Visual Steganography Core</strong>
